@@ -55,7 +55,7 @@ I'm starting to write publicly about both: 1C engineering - my main professional
 area - and notes from learning Go as a side project.
 
 **Stack:**
-- **1C (primary, 7+ years):** custom configurations on БСП, УНФ, БП, ЗУП, УТ, ДО,
+- **1C (primary, 8+ years):** custom configurations on БСП, УНФ, БП, ЗУП, УТ, ДО,
   ERP (partial) · EDT · integrations - message brokers, HTTP/WEB services,
   WebSocket · CI/CD · unit testing
 - **Go (learning, side projects):** goroutines & channels, WebAssembly, working
@@ -100,7 +100,7 @@ WebAssembly и разными API. [goscope](https://github.com/LunatikDG/goscop
 проекта.
 
 **Стек:**
-- **1С (основной, 7+ лет):** нетиповые конфигурации на БСП, УНФ, БП, ЗУП, УТ,
+- **1С (основной, 8+ лет):** нетиповые конфигурации на БСП, УНФ, БП, ЗУП, УТ,
   ДО, частично ERP · EDT · интеграции — брокеры сообщений, HTTP/WEB-сервисы,
   WebSocket · CI/CD · Unit-тесты
 - **Go (изучаю, личные проекты):** горутины и каналы, WebAssembly, работа с
@@ -133,7 +133,7 @@ WebAssembly и разными API. [goscope](https://github.com/LunatikDG/goscop
 
 | | |
 |---|---|
-| **[GetManHTTP](https://github.com/LunatikDG/GetManHTTP)** | HTTP-client for the 1C platform - build request collections, nest them by folder, auto-save on a schedule. ⭐ 16 · 15+ community issues · GPL-3.0 |
+| **[GetManHTTP](https://github.com/LunatikDG/GetManHTTP)** | HTTP-client for the 1C platform - build request collections, nest them by folder, auto-save on a schedule. ⭐ 17 · 15+ community issues · GPL-3.0 |
 | **[goscope](https://github.com/LunatikDG/goscope)** | Interactive Go concurrency visualizer (WebAssembly): goroutines, channels, and deadlocks in your browser. [Live demo →](https://lunatikdg.github.io/goscope/) · MIT |
 
 <div align="center">
