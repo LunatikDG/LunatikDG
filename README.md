@@ -36,7 +36,7 @@
 <a name="english"></a>
 ## 🇬🇧 English
 
-I'm a software engineer with **7+ years of commercial experience in 1C** -
+I'm a software engineer with **8+ years of commercial experience in 1C** -
 enterprise automation, ERP-style business logic, and integrations across a wide
 range of configurations: custom (БСП-based) solutions, УНФ, БП, ЗУП, УТ, ДО, and
 partially ERP. On the tooling side: EDT, integrations of all kinds (message
@@ -83,7 +83,7 @@ area - and notes from learning Go as a side project.
 <a name="русский"></a>
 ## 🇷🇺 Русский
 
-Я разработчик с **7+ годами коммерческого опыта в 1С** - автоматизация
+Я разработчик с **8+ годами коммерческого опыта в 1С** - автоматизация
 бизнес-процессов, ERP-логика и интеграции в широком спектре конфигураций:
 нетиповые решения на БСП, УНФ, БП, ЗУП, УТ, ДО, частично ERP. Из инструментов:
 EDT, интеграции любых типов (брокеры сообщений, HTTP/WEB-сервисы, WebSocket),
