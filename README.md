@@ -2,7 +2,7 @@
 
 # Hi 👋 I'm Dmitriy
 
-**1C engineer with 7+ years of enterprise experience - writing about it, and building personal projects in Go on the side**
+**1C engineer with 8+ years of enterprise experience - writing about it, and building personal projects in Go on the side**
 
 **📚 Blog & writing**
 
