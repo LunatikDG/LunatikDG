@@ -62,7 +62,7 @@ area - and notes from learning Go as a side project.
   with external APIs
 
 **What I bring:**
-- 7+ years of real-world 1C/enterprise experience across a wide range of
+- 8+ years of real-world 1C/enterprise experience across a wide range of
   configurations and integration types
 - A builder's mindset - I finish and maintain what I start (see project history
   below)
@@ -107,7 +107,7 @@ WebAssembly и разными API. [goscope](https://github.com/LunatikDG/goscop
   внешними API
 
 **Что я умею:**
-- 7+ лет реального опыта в 1С/enterprise по широкому кругу конфигураций и типов
+- 8+ лет реального опыта в 1С/enterprise по широкому кругу конфигураций и типов
   интеграций
 - Довожу проекты до конца и поддерживаю их, а не бросаю на середине (см. историю
   репозиториев ниже)
